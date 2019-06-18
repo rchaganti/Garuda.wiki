@@ -60,3 +60,4 @@ I have been experimenting a bit trying to implement a totally new framework that
 
 BTW, just before my session at the EU conference, I had a couple of hours to kill and created this logo!
 
+![Garuda](https://github.com/rchaganti/Garuda/blob/master/images/logo.png?raw=true)
