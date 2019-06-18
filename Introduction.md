@@ -2,7 +2,7 @@ Operations validation using PowerShell and Pester has been one of my favorite to
 
 In this series of articles, I will write about the need for a new framework and introduce the new framework which I demonstrated at [PowerShell Conference Europe](http://www.psconf.eu/). There is still a lot of work to be done and this series will act as a way to express where I want to see this whole framework and the end goals.
 
-In this part, you will see what are the available options today for operations validation and / or similar use cases and what their limitations are. Towards the end, I will briefly introduce the new architecture that I am proposing for a distributed and flexible operations validation framework.
+In this article, you will see what are the available options today for operations validation and / or similar use cases and what their limitations are. Towards the end, I will briefly introduce the new architecture that I am proposing for a distributed and flexible operations validation framework.
 
 ## The Current State
 
@@ -57,8 +57,6 @@ The result retrieval from the remote targets happens at a central console. For t
 ## Introducing Garuda
 
 I have been experimenting a bit trying to implement a totally new framework that satisfies most if not all of the desired state requirements. This is still in a [proof-of-concept phase](https://github.com/rchaganti/garuda). There is not even documentation of how to use this yet. This is what I demonstrated at the PowerShell Conference EU 2019 a week ago. I named this framework Garuda. I will write about the naming choice in the next post.
-
-Today's article is an introduction to the thought process behind Garuda. In the next post, I will explain the architecture of Garuda and talk about how some of the desired state requirements are implemented.
 
 BTW, just before my session at the EU conference, I had a couple of hours to kill and created this logo!
 
